@@ -28,7 +28,7 @@
 <main id="main" class="article">
   <div class="wrap-narrow">
   <h1>CrossOff Privacy Policy</h1>
-  <p class="updated">Effective 18 November 2026</p>
+  <p class="updated">Effective 29 November 2026</p>
 
   <p>CrossOff is a personal productivity app for iPhone and Android that
   helps you block distracting apps, finish what you planned, and stay
@@ -82,7 +82,9 @@
     versions, when, and which sign-in button you used.</li>
     <li><strong>Things you create:</strong> tasks, lists, actions,
     schedules, the steps inside a task, XP and completion history, the
-    coins you earn and what you unlock in the Store, your settings (your
+    coins you earn, what you unlock in the Store and what else your
+    coins were spent on (extra screen time and relax days you bought),
+    your settings (your
     theme and character, reminders, sharing switches) and the answers
     you gave when you set up CrossOff (the areas you picked, the band
     of screen time you said you have). These sync to your account so
@@ -152,6 +154,15 @@
     or that setup was completed) in our database and send them to
     PostHog (see Usage statistics below). None of this is sold or used
     for advertising.</li>
+    <li><strong>The one-week check-in:</strong> after your first week
+    the app may ask how it is going. If you answer, what you tap and
+    anything you type is emailed to our support inbox, with the email
+    address on your account as the reply address so we can answer you,
+    together with how many app limits you have set and whether the
+    phone is an iPhone or an Android phone. No other technical details
+    are attached and no copy goes to Sentry. What you tapped — never
+    what you typed — is also a usage event (below). Answering is
+    optional.</li>
     <li><strong>Reports you send us:</strong> if you choose to send a
     report from Settings › Report a problem, what you write is emailed
     to our support inbox, with the email address on your account as the
@@ -249,7 +260,9 @@
     your account as a Focus entry in your History, with the task's
     text. That a Focus session or a relax
     day happened is a usage event (below); a relax day's details ride
-    only a problem report you choose to send.</li>
+    only a problem report you choose to send. A relax day you buy with
+    coins is also recorded in your wallet, on your account, which only
+    you can read.</li>
   </ul>
 
   <h2>What your friends can see</h2>
@@ -289,6 +302,11 @@
     <li>Requests you send them — for unlock time, a settings change,
     opening your Vault, or ending Focus Mode early — with the minutes
     asked, never app names or Vault contents.</li>
+    <li><strong>Coins spent on screen time:</strong> if you spend coins
+    on extra screen time, linked friends get one short notification
+    saying so, with your first name, the coins and the minutes. It
+    never says which apps or limits, or your balance. A relax day you
+    buy is not announced to anyone.</li>
     <li>The day you last opened CrossOff ("hasn't opened the app in 3
     days"): the app shows it to the friends you chose as Vault
     approvers, and shows you the same about them. The record itself is
@@ -313,8 +331,9 @@
     and may offer to nudge you to turn it back on; you can pause those
     nudges, and that choice is copied to your friends' lists so their
     apps respect it. The fact and the length of the outage are recorded
-    on your friends list (see Other accounts below). Nothing else about
-    your Screen Control reaches them — and turning Screen Control off
+    on your friends list (see Other accounts below). Apart from the
+    requests and the coin notification described in this list, nothing
+    else about your Screen Control reaches them — and turning Screen Control off
     inside the app with Face ID or your passcode tells nobody.</li>
     <li>If your subscription lapses and your blocking turns off, linked
     friends get one notification saying so.</li>
@@ -417,12 +436,13 @@
     for pushes between friends, the newsletter list's export) and two
     database triggers run beside the database in Australia.</li>
     <li><strong>SendGrid</strong> (Twilio, United States) — delivers the
-    one-time code when you confirm an email address, and the reports
-    you send from Settings › Report a problem. Receives your email
-    address, and a report's contents, for those purposes only.</li>
+    one-time code when you confirm an email address, the reports
+    you send from Settings › Report a problem and your answers to the
+    one-week check-in. Receives your email address, and a report's or
+    a check-in's contents, for those purposes only.</li>
     <li><strong>Namecheap Private Email</strong> (United States) —
-    hosts our support inbox: holds the reports you send us and our
-    replies.</li>
+    hosts our support inbox: holds the reports and check-in answers
+    you send us and our replies.</li>
     <li><strong>RevenueCat</strong> (United States) — subscription
     receipt validation. Receives your user ID and purchase receipts;
     never your payment details.</li>
@@ -497,9 +517,10 @@
   <h2>How long we keep things</h2>
   <p>Your account and synced data: until you delete the account. Safety
   copies: seven days, then they are replaced. Email sign-in codes: the
-  record goes about a day after the code expires. Problem reports: the
-  emailed copy stays in our support inbox for twelve months after we
-  last wrote to you; the Sentry copy, and crash reports, for 90 days.
+  record goes about a day after the code expires. Problem reports and
+  check-in answers: the emailed copy stays in our support inbox for
+  twelve months after we last wrote to you; a report's Sentry copy, and
+  crash reports, for 90 days.
   Usage statistics: 12 months. Feats: 30 days. The record of days
   Screen Control was kept: 60 days. Your habit data while Habits are
   switched off: a year from the day you switched them off. Push and report send records: stamped to
@@ -580,6 +601,10 @@
   and run no analytics on the site.</p>
 
   <h2>Changes</h2>
+  <p>The page effective 29 November 2026 added the one-week check-in,
+  and coins spent on extra screen time or a relax day: your friends are
+  told when you buy screen time, and your wallet records what you
+  bought.</p>
   <p>The page effective 18 November 2026 added the Habits switch and
   its one-year keep, the record of days Screen Control was kept, and
   feats.</p>
