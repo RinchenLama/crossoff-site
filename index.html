@@ -1,42 +1,261 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-AU">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>CrossOff — Coming soon</title>
-<meta name="description" content="CrossOff is coming soon.">
+<title>CrossOff: screen time limits a friend holds the key to</title>
+<meta name="description" content="CrossOff blocks the apps that eat your day, and a friend holds the key. Want more time? You ask, and they approve or decline from their own phone. For iPhone.">
 <link rel="canonical" href="https://crossoff.io/">
+<meta name="apple-itunes-app" content="app-id=6798132686">
 <meta name="theme-color" content="#f4f8fb" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#10181e" media="(prefers-color-scheme: dark)">
+
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://crossoff.io/">
-<meta property="og:title" content="CrossOff — Coming soon">
-<meta property="og:description" content="Coming soon.">
+<meta property="og:title" content="CrossOff: a friend holds the key to your screen time">
+<meta property="og:description" content="Block the apps that eat your day. Want more time? Ask your friend.">
 <meta property="og:image" content="https://crossoff.io/assets/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
+
 <link rel="icon" href="assets/icon.png">
 <link rel="apple-touch-icon" href="assets/icon.png">
 <link rel="preload" href="assets/fonts/quicksand-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/quicksand-600.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/site.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "CrossOff",
+  "operatingSystem": "iOS",
+  "applicationCategory": "ProductivityApplication",
+  "url": "https://crossoff.io/",
+  "installUrl": "https://apps.apple.com/au/app/crossoff/id6798132686",
+  "description": "Screen time limits enforced by iOS, with a friend who approves or declines requests for more time.",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "AUD" }
+}
+</script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
-<header class="nav">
+<header class="nav" id="nav">
   <div class="wrap nav-inner">
     <a class="brand" href="/"><img src="assets/icon.png" alt="" width="30" height="30">CrossOff</a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#how">How it works</a>
+      <a href="#friend">Your friend</a>
+      <a href="#limits">Limits</a>
+      <a href="#pricing">Pricing</a>
+      <a href="support.html">Support</a>
+    </nav>
+    <div class="nav-cta"><a class="btn" href="/get/">Get the app</a></div>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav-panel" aria-label="Menu"><span></span><span></span><span></span></button>
   </div>
 </header>
+<div class="nav-panel" id="nav-panel">
+  <a href="#how">How it works</a>
+  <a href="#friend">Your friend</a>
+  <a href="#limits">Limits</a>
+  <a href="#pricing">Pricing</a>
+  <a href="support.html">Support</a>
+  <a class="btn" href="/get/">Get the app</a>
+</div>
 
-<main class="soon">
-  <div class="soon-bg" aria-hidden="true"><i></i><i></i><i></i></div>
-  <div>
-    <img class="soon-icon fade" src="assets/icon.png" alt="" width="96" height="96">
-    <h1 class="fade" style="--i:1">Coming soon.</h1>
-    <p class="lede fade" style="--i:2">Something worth waiting for. Want to know the moment it's ready?</p>
-    <p class="fade" style="--i:3"><a class="btn btn-lg" href="mailto:support@crossoff.io?subject=Tell%20me%20when%20CrossOff%20is%20out">Tell me when it's out</a></p>
-    <p class="soon-foot fade" style="--i:4">© 2026 CrossOff · <a href="mailto:support@crossoff.io">support@crossoff.io</a></p>
+<main id="main">
+
+<!-- ===================== HERO ===================== -->
+<section class="hero" aria-labelledby="hero-title">
+  <div class="hero-bg" aria-hidden="true"><i></i><i></i><i></i></div>
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <h1 id="hero-title" data-reveal><span class="line">Your screen time.</span><span class="line">A friend holds the key.</span></h1>
+      <p class="lede" data-reveal style="--i:1">CrossOff blocks the apps that eat your day. Want more time? You ask a friend, and they approve or decline from their own phone.</p>
+      <div class="cta-row" data-reveal style="--i:2">
+        <a class="store-pill" href="/get/" aria-label="Download CrossOff on the App Store"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.4 12.6c0-2.5 2-3.7 2.1-3.7-1.2-1.7-3-1.9-3.6-2-1.5-.2-3 .9-3.8.9-.8 0-2-.9-3.3-.9-1.7 0-3.3 1-4.2 2.5-1.8 3.1-.5 7.8 1.3 10.3.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.3.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9-.1 0-2.8-1-2.8-4.3zM14 5.3c.7-.8 1.2-2 1-3.2-1 0-2.2.7-2.9 1.5-.6.7-1.2 1.9-1.1 3 1.1.1 2.3-.6 3-1.3z"/></svg><span><small>Download on the</small><b>App Store</b></span></a>
+        <a class="btn btn-lg btn-secondary" href="#how">See how it works</a>
+      </div>
+      <p class="hero-note" data-reveal style="--i:3"><span class="dot" aria-hidden="true"></span>For iPhone. Helping a friend is free.</p>
+    </div>
+
+    <div class="hero-stage" data-reveal="scale" style="--i:2">
+      <div class="hero-tilt">
+        <div class="phone">
+          <div class="phone-screen"><img src="assets/img/shot-screencontrol.webp" width="600" height="1304" alt="The Screen Control page in CrossOff: the main switch, app limits, and the Vault" style="width:100%;height:100%;object-fit:cover;object-position:top"></div>
+        </div>
+        <div class="float-card fc-buddy" aria-hidden="true"><span class="ico"><img src="assets/img/friend-04.webp" alt="" width="26" height="26"></span><div><strong>Maya approved 15 minutes</strong><small>Screen Control · just now</small></div></div>
+        <div class="float-card fc-streak" style="right:-22%" aria-hidden="true"><span class="ico">🪙</span><div><strong>Kept day</strong><small>Coins earned</small></div></div>
+      </div>
+    </div>
   </div>
+</section>
+
+<!-- ===================== THE PROBLEM ===================== -->
+<section class="section" id="why" aria-labelledby="why-title">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow" data-reveal>Sound familiar?</p>
+      <h2 id="why-title" data-reveal style="--i:1">You set a limit. Then you tapped "Ignore".</h2>
+      <p class="sub" data-reveal style="--i:2">A limit you can lift by yourself lasts until the first weak moment. CrossOff puts one person you trust between you and "just 15 more minutes".</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== HOW IT WORKS ===================== -->
+<section class="section section-alt" id="how" aria-labelledby="how-title">
+  <div class="wrap split">
+    <div class="split-copy">
+      <p class="eyebrow" data-reveal>How it works</p>
+      <h2 id="how-title" data-reveal style="--i:1">Three steps, about two minutes.</h2>
+      <ul class="points">
+        <li data-reveal style="--i:2"><span class="pi">1</span><span><b>Choose your apps and a limit.</b> One daily limit for the big ones, or a limit each.</span></li>
+        <li data-reveal style="--i:3"><span class="pi">2</span><span><b>Invite a friend.</b> A partner, a flatmate, a mate. They install CrossOff and enter your code.</span></li>
+        <li data-reveal style="--i:4"><span class="pi">3</span><span><b>Time's up means time's up.</b> To get more, send a request. Your friend approves or declines.</span></li>
+      </ul>
+      <p class="sub" data-reveal style="--i:5">Blocking is done by iOS Screen Time, so it holds even if you force-quit CrossOff.</p>
+    </div>
+    <div class="split-media stage" data-reveal="right" style="--i:2">
+      <div class="phone">
+        <div class="phone-screen" role="img" aria-label="A blocked app's screen: Time's up for today. Ask your friend for more time in CrossOff.">
+          <div class="shield-screen">
+            <div class="shield-ico" aria-hidden="true"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2h12M6 22h12M7 2v4.5a5 5 0 0 0 2 4l3 1.5-3 1.5a5 5 0 0 0-2 4V22M17 2v4.5a5 5 0 0 1-2 4l-3 1.5 3 1.5a5 5 0 0 1 2 4V22"/></svg></div>
+            <h4>Time's up for today</h4>
+            <p>Ask your friend for more time in CrossOff.</p>
+            <div class="shield-btn">OK</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== YOUR FRIEND ===================== -->
+<section class="section" id="friend" aria-labelledby="friend-title">
+  <div class="wrap split reverse">
+    <div class="split-copy">
+      <p class="eyebrow" data-reveal>Your friend</p>
+      <h2 id="friend-title" data-reveal style="--i:1">They answer from the notification.</h2>
+      <p class="sub" data-reveal style="--i:2">Your request arrives on their phone. One press to approve or decline. No app to dig through, no password to remember.</p>
+      <ul class="points">
+        <li data-reveal style="--i:3"><span class="pi">👀</span><span><b>They see minutes, never which app.</b> What you block stays on your iPhone.</span></li>
+        <li data-reveal style="--i:4"><span class="pi">💙</span><span><b>Free for them, always.</b> Approving and declining never costs your friend anything.</span></li>
+        <li data-reveal style="--i:5"><span class="pi">🔔</span><span><b>No quiet way out.</b> If you turn Screen Control off with your phone passcode, your friend is told.</span></li>
+        <li data-reveal style="--i:6"><span class="pi">🤝</span><span><b>Pacts.</b> Keep a limit or a habit together as a group, for a set number of days.</span></li>
+      </ul>
+    </div>
+    <div class="split-media" data-reveal="left" style="--i:2">
+      <div>
+        <div class="push" id="push" data-approved="<b>Approved.</b><br>Sam has 20 more minutes. You never see which app it was for.">
+          <div class="push-head"><img src="assets/icon.png" alt="" width="20" height="20"><span>CrossOff</span><span>now</span></div>
+          <div class="push-body"><b>Sam is asking for 20 minutes</b><br>Hold or pull down to answer.</div>
+          <div class="push-actions" aria-hidden="true"><span class="yes">Approve</span><span>Just 10 min</span><span>Decline</span></div>
+        </div>
+        <div class="buddies" aria-label="You and your friends, linked">
+          <div class="buddy"><span class="av"><img src="assets/img/friend-01.webp" alt="" width="52" height="52"></span>You</div>
+          <span class="buddy-link" aria-hidden="true"></span>
+          <div class="buddy"><span class="av"><img src="assets/img/friend-04.webp" alt="" width="52" height="52"></span>Sam</div>
+          <span class="buddy-link" aria-hidden="true"></span>
+          <div class="buddy"><span class="av"><img src="assets/img/friend-07.webp" alt="" width="52" height="52"></span>Maya</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== LIMITS ===================== -->
+<section class="section section-alt" id="limits" aria-labelledby="limits-title">
+  <div class="wrap split">
+    <div class="split-copy">
+      <p class="eyebrow" data-reveal>Screen Control</p>
+      <h2 id="limits-title" data-reveal style="--i:1">Limits that fit a real week.</h2>
+      <ul class="points">
+        <li data-reveal style="--i:2"><span class="pi">⏳</span><span><b>Daily limits</b> for the apps that pull you away.</span></li>
+        <li data-reveal style="--i:3"><span class="pi">🌅</span><span><b>Focus hours</b> keep your mornings and nights off-screen.</span></li>
+        <li data-reveal style="--i:4"><span class="pi">🔐</span><span><b>The Vault</b> locks an app around the clock. Only a friend you choose can open it, a few minutes at a time.</span></li>
+        <li data-reveal style="--i:5"><span class="pi">🌐</span><span><b>Websites too</b>, so the browser is not the back door.</span></li>
+        <li data-reveal style="--i:6"><span class="pi">🪙</span><span><b>Coins for kept days.</b> Spend them on 15 more minutes, a relax day, or a new character.</span></li>
+        <li data-reveal style="--i:7"><span class="pi">✅</span><span><b>Habits, if you want them.</b> A daily list to cross off, with streaks. Off by default.</span></li>
+      </ul>
+    </div>
+    <div class="split-media" data-reveal="right" style="--i:2">
+      <div class="phone">
+        <div class="phone-screen"><img src="assets/img/shot-focus.webp" width="600" height="1304" loading="lazy" alt="Focus hours in CrossOff: apps blocked until 9 in the morning and from 6 at night, with a relax day switch" style="width:100%;height:100%;object-fit:cover;object-position:top"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== PRIVACY ===================== -->
+<div class="band">
+  <div class="wrap band-inner">
+    <p class="quote" data-reveal>CrossOff can't see which apps you block.</p>
+    <p class="sub" data-reveal style="--i:1">Apple's Screen Time keeps your selection on your iPhone. No advertising, and your information is never sold. <a href="privacy.html">Read the privacy policy</a></p>
+  </div>
+</div>
+
+<!-- ===================== PRICING ===================== -->
+<section class="section" id="pricing" aria-labelledby="pricing-title">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow" data-reveal>Pricing</p>
+      <h2 id="pricing-title" data-reveal style="--i:1">Helping a friend is free.</h2>
+      <p class="sub" data-reveal style="--i:2">Blocking your own apps is one yearly subscription. The App Store shows the price before you pay, and you can cancel any time from your Apple subscriptions.</p>
+    </div>
+    <div class="plans">
+      <div class="plan" data-reveal>
+        <h3>Free</h3>
+        <p class="price">For the friend who holds the key</p>
+        <ul>
+          <li>Approve or decline requests</li>
+          <li>Open a friend's Vault for a few minutes</li>
+          <li>Home, Notifications and your character</li>
+        </ul>
+      </div>
+      <div class="plan featured" data-reveal style="--i:1">
+        <span class="tag">First year A$19.99</span>
+        <h3>CrossOff Pro</h3>
+        <p class="price">A$34.99 a year in Australia, with your first year at A$19.99.</p>
+        <ul>
+          <li>App limits, focus hours and the Vault</li>
+          <li>Coins, relax days and pacts</li>
+          <li>Habits, streaks and progress</li>
+          <li>Widgets, Apple Watch and Live Activities</li>
+        </ul>
+        <p class="fine">Subscriptions are managed by Apple. If yours ever lapses, your blocks lift. We never hold your phone over a payment.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FINAL CTA ===================== -->
+<section class="cta-final" id="get" aria-labelledby="get-title">
+  <div class="glow" aria-hidden="true"></div>
+  <div class="wrap">
+    <h2 id="get-title" data-reveal>Set it up on a clear-headed day.</h2>
+    <p class="lede" data-reveal style="--i:1">If a friend sent you here, install CrossOff, open Friends, tap ＋ and enter their code.</p>
+    <div class="cta-row" data-reveal style="--i:2">
+      <a class="store-pill" href="/get/" aria-label="Download CrossOff on the App Store"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.4 12.6c0-2.5 2-3.7 2.1-3.7-1.2-1.7-3-1.9-3.6-2-1.5-.2-3 .9-3.8.9-.8 0-2-.9-3.3-.9-1.7 0-3.3 1-4.2 2.5-1.8 3.1-.5 7.8 1.3 10.3.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.3.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9-.1 0-2.8-1-2.8-4.3zM14 5.3c.7-.8 1.2-2 1-3.2-1 0-2.2.7-2.9 1.5-.6.7-1.2 1.9-1.1 3 1.1.1 2.3-.6 3-1.3z"/></svg><span><small>Download on the</small><b>App Store</b></span></a>
+    </div>
+    <p class="note" data-reveal style="--i:3">For iPhone, iOS 16.4 or later. Android is on the way.</p>
+  </div>
+</section>
+
 </main>
 
+<footer>
+  <div class="wrap foot">
+    <div class="foot-links">
+      <a href="support.html">Support</a>
+      <a href="/press/">Press</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="terms.html">Terms</a>
+      <a href="mailto:support@crossoff.io">support@crossoff.io</a>
+    </div>
+    <div>© 2026 CrossOff</div>
+  </div>
+</footer>
+
+<script src="assets/site.js" defer></script>
 </body>
 </html>

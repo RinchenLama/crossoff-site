@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>A friend wants you to hold the key</title>
+<meta name="description" content="Your friend is cutting their screen time with CrossOff and needs someone to approve or decline when they ask for more. It's free for you.">
+<meta name="robots" content="noindex">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Will you hold the key?">
+<meta property="og:description" content="Your friend is cutting their screen time with CrossOff. You approve or decline when they ask for more. Free for you.">
+<meta property="og:image" content="https://crossoff.io/assets/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/icon.png">
+<link rel="stylesheet" href="/assets/site.css">
+<style>
+  main { min-height: 100vh; display: grid; place-items: center; padding: 32px 20px; }
+  .box { max-width: 32rem; text-align: center; }
+  .box img.icon { border-radius: 22px; }
+  .steps { text-align: left; margin: 28px auto; display: grid; gap: 14px; }
+  .step { background: var(--card); border: 1px solid var(--border); border-radius: var(--r-lg); padding: 16px 18px; box-shadow: var(--shadow-sm); }
+  .step b { display: block; font-family: var(--font-display); margin-bottom: 4px; }
+  .step .row { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; margin-top: 10px; }
+  .code { font: 700 1.5rem ui-monospace, SFMono-Regular, Menlo, monospace; letter-spacing: .12em; background: var(--soft); border-radius: 12px; padding: 8px 14px; }
+  .copy { border: 0; background: var(--soft); color: var(--text); border-radius: 999px; padding: 9px 14px; font: 600 .9rem var(--font-display); cursor: pointer; }
+  .no-code .has-code { display: none; }
+  .has-a-code .lacks-code { display: none; }
+  .fine { color: var(--muted); font-size: .9rem; }
+</style>
+</head>
+<body class="no-code">
+<main>
+  <div class="box">
+    <img class="icon" src="/assets/icon.png" alt="" width="84" height="84">
+    <h1>Will you hold the key?</h1>
+    <p class="lede">Your friend is cutting their screen time with CrossOff. When they want more time, they ask you, and you approve or decline. It's free for you.</p>
+
+    <div class="steps">
+      <div class="step">
+        <b>1. Get CrossOff</b>
+        Install it and sign in.
+        <div class="row"><a class="btn" href="/get/">Download on the App Store</a></div>
+      </div>
+      <div class="step has-code">
+        <b>2. Link with your friend</b>
+        Already installed? Open the invite. Or open Friends, tap ＋ and enter this code.
+        <div class="row">
+          <span class="code" id="code"></span>
+          <button class="copy" type="button" id="copy">Copy</button>
+          <a class="btn btn-secondary" id="open" href="#">Open in CrossOff</a>
+        </div>
+        <p class="fine" id="copied" role="status" aria-live="polite"></p>
+      </div>
+      <div class="step lacks-code">
+        <b>2. Link with your friend</b>
+        Open Friends, tap ＋ and enter the code from your friend's message.
+      </div>
+    </div>
+    <p class="fine">A code works for one friend and lasts 7 days. You see that your friend asked for time, never which app it was for. <a href="/">What is CrossOff?</a></p>
+  </div>
+</main>
+<!-- The code rides in the address's # part, which a browser never sends to a
+     server. Only letters and digits are accepted, so nothing from the address
+     is ever drawn as markup or opened as a link of another kind. -->
+<script>
+(function () {
+  var raw = (location.hash || "").slice(1).trim().toUpperCase();
+  if (!/^[A-Z0-9]{4,12}$/.test(raw)) return;
+  document.body.className = "has-a-code";
+  document.getElementById("code").textContent = raw;
+  document.getElementById("open").href = "dailyplan://invite/" + raw;
+  document.getElementById("copy").addEventListener("click", function () {
+    var said = document.getElementById("copied");
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(raw).then(
+        function () { said.textContent = "Code copied."; },
+        function () { said.textContent = "Couldn't copy. Type the code in."; }
+      );
+    } else {
+      said.textContent = "Couldn't copy. Type the code in.";
+    }
+  });
+})();
+</script>
+</body>
+</html>

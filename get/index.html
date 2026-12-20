@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Get CrossOff</title>
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://crossoff.io/get/">
+<link rel="icon" href="/assets/icon.png">
+<link rel="stylesheet" href="/assets/site.css">
+<!-- One address for every "Get it here" link ever sent. iPhone, iPad and Mac
+     go straight to the App Store; everyone else sees the note below.
+     When Android is on Google Play, add its branch here and nowhere else. -->
+<script>
+(function () {
+  var STORE = "https://apps.apple.com/au/app/crossoff/id6798132686";
+  var ua = navigator.userAgent || "";
+  var apple = /iPhone|iPad|iPod|Macintosh/.test(ua);
+  if (apple) location.replace(STORE);
+  else document.documentElement.className = "other";
+})();
+</script>
+<noscript><meta http-equiv="refresh" content="0; url=https://apps.apple.com/au/app/crossoff/id6798132686"></noscript>
+<style>
+  main { min-height: 100vh; display: grid; place-items: center; text-align: center; padding: 32px 20px; }
+  .box { max-width: 30rem; }
+  .box img { border-radius: 22px; }
+  .only-other { display: none; }
+  .other .only-other { display: block; }
+  .other .only-apple { display: none; }
+</style>
+</head>
+<body>
+<main>
+  <div class="box">
+    <img src="/assets/icon.png" alt="" width="96" height="96">
+    <h1>CrossOff</h1>
+    <p class="lede only-apple">Opening the App Store.</p>
+    <p class="lede only-other">CrossOff is on the App Store for iPhone. Android is on the way.</p>
+    <p><a class="btn btn-lg" href="https://apps.apple.com/au/app/crossoff/id6798132686">Open the App Store</a></p>
+    <p class="only-other"><a href="mailto:support@crossoff.io?subject=Tell%20me%20when%20CrossOff%20is%20on%20Android">Tell me when it's on Android</a></p>
+  </div>
+</main>
+</body>
+</html>
